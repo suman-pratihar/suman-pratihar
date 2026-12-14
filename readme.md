@@ -55,38 +55,37 @@ B.Tech Computer Science & Engineering graduate with knowledge of **Python, SQL, 
 <details open>
 <summary><b>🗄️ SQL</b></summary>
 
-- SQL fundamentals: DDL, DML, DQL, and DCL operations
-- Joins: INNER, LEFT, RIGHT, and FULL OUTER JOIN
-- Subqueries, Nested Queries, and Correlated Subqueries
-- Aggregate Functions, `GROUP BY`, `HAVING`, `WHERE`, and `ORDER BY`
-- Database Constraints, Views, Indexes, and Data Manipulation
-- Advanced SQL: Window Functions, Ranking, and Analytical Queries
+- Proficient in SQL fundamentals, including DDL, DML, DQL, and DCL operations.
+- Practical understanding of different Joins, such as INNER, LEFT, RIGHT, and FULL OUTER JOIN.
+- Familiar with Subqueries, Nested Queries, and Correlated Subqueries.
+- Skilled in using Aggregate Functions, GROUP BY, HAVING, WHERE, and ORDER BY clauses.
+- Understanding of Database Constraints, Views, Indexes, and Data Manipulation.
+- Knowledge of Advanced SQL techniques, including Window Functions, Ranking, and Analytical Queries.
 
 </details>
 
 <details open>
 <summary><b>📊 Power BI</b></summary>
 
-- Data Cleaning, Transformation, and Preparation using Power Query
-- Data Modelling, Relationships, and Schema Design
-- DAX Measures, Calculated Columns, and Basic Calculations
-- KPI Cards and Interactive Dashboards
-- Visualizations, Charts, Tables, and Slicers
-- Drill Through, Drill Down, Report Filtering, and Formatting
-- Dashboard Design, Data Presentation, and Storytelling with business insights
-
+- Skilled in Data Cleaning, Transformation, and Preparation using Power Query.
+- Understanding of Data Modelling, Relationships, and Schema Design.
+- Experience with DAX Measures, Calculated Columns, and Basic Calculations.
+- Ability to create KPI Cards and Interactive Dashboards.
+- Familiar with Visualizations, Charts, Tables, and Slicers.
+- Knowledge of Drill Through, Drill Down, Report Filtering, and Formatting.
+- Understanding of Dashboard Design and Data Presentation.
+- Ability to present business insights through Data Visualization and Storytelling.
 </details>
 
 <details open>
 <summary><b>📚 Python Libraries (NumPy, Pandas)</b></summary>
 
-- NumPy array operations: Creation, Indexing, Slicing, and Reshaping
-- Broadcasting, Mathematical, and Statistical Operations
-- Aggregation Functions and Numerical Computations
-- Pandas Series, DataFrames, and Data Manipulation
-- Data Cleaning, Preprocessing, Missing Value Handling, Filtering, Sorting, and GroupBy
-- Data Merging, Joining, Concatenation, and Exploratory Data Analysis (EDA)
-
+- Proficient in NumPy array operations, including Creation, Indexing, Slicing, and Reshaping.
+- Understanding of Broadcasting, Mathematical, and Statistical Operations.
+- Familiar with Aggregation Functions and Numerical Computations.
+- Hands-on knowledge of Pandas Series, DataFrames, and Data Manipulation.
+- Skilled in Data Cleaning, Preprocessing, Missing Value Handling, Filtering, Sorting, and GroupBy.
+- Understanding of Data Merging, Joining, Concatenation, and Exploratory Data Analysis (EDA).
 </details>
 
 ---
@@ -132,9 +131,9 @@ Bankura Unnayani Institute of Engineering | 2022 – 2026 | CGPA: 6.77
 ## 📫 Let's Connect
 
 - 🌐 Portfolio: [pratiharsuman0-lab.github.io/Portfolio](https://pratiharsuman0-lab.github.io/Portfolio/)
-- 💼 LinkedIn: [suman-pratihar](https://linkedin.com/in/suman-pratihar-3881553b9)
+- 💼 LinkedIn: [suman-pratihar](https://www.linkedin.com/in/sumanpratihar)
 - 📧 Email: [pratiharsuman0@gmail.com](mailto:pratiharsuman0@gmail.com)
-- 🐙 GitHub: [@pratiharsuman0-lab](https://github.com/pratiharsuman0-lab)
+- 🐙 GitHub: [suman-pratihar](https://github.com/suman-pratihar)
 
 ---
 
