@@ -43,12 +43,12 @@ B.Tech Computer Science & Engineering graduate with knowledge of **Python, SQL, 
 <details open>
 <summary><b>🐍 Python</b></summary>
 
-- Python basics: variables, data types, operators, loops, conditional statements, and string operations
-- OOP principles: Classes, Objects, Constructors, Inheritance, Encapsulation, Polymorphism, and Abstraction
-- Functions, recursion, lambda expressions, `*args`, `**kwargs`, and variable scope
-- Collections: Lists, Tuples, Sets, and Dictionaries
-- Advanced concepts: Iterators, Generators, Decorators, Closures, Comprehensions, Map, Filter, and Reduce
-- Exception Handling and File Operations (reading, writing, and appending files)
+- Proficient in Python basics, covering variables, data types, operators, loops, conditional statements, and string operations.
+- Practical understanding of OOP principles, including Classes, Objects, Constructors, Inheritance, Encapsulation, Polymorphism, and Abstraction.
+- Familiar with function implementation, recursion, lambda expressions, args, *kwargs, and variable scope.
+- Hands-on knowledge of Python collections such as Lists, Tuples, Sets, and Dictionaries.
+- Understanding of advanced concepts, including Iterators, Generators, Decorators, Closures, Comprehensions, Map, Filter, and Reduce.-
+- Experience with Exception Handling and File Operations, including reading, writing, and appending files.
 
 </details>
 
